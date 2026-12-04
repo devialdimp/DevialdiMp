@@ -45,7 +45,7 @@ I focus on developing practical, efficient, and scalable digital solutions throu
 |:---|:---|
 | Web Development | Full-Stack Application Development |
 | Backend Development | Laravel, PHP, Node.js & Express |
-| Frontend Development | HTML, CSS, JavaScript & React |
+| Frontend Development | HTML, CSS, JavaScript |
 | Database Management | MySQL & PostgreSQL |
 | Networking | Network Infrastructure & Administration |
 | Cloud & Deployment | AWS, Google Cloud & Docker |
@@ -63,7 +63,7 @@ I focus on developing practical, efficient, and scalable digital solutions throu
 **Frontend Development**
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 </div>
 
 **Backend Development**
